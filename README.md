@@ -23,7 +23,6 @@ pytest -v
 ```
 
 ## Perguntas de evidência
-coloca um pouco mais informal e mais curto as respostas
 
 1. O que representa a etapa de CI neste projeto?
 
